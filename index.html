@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komunitas Shelter Warga Pa'baeng-baeng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-left">
+    <img src="static/logo.png" alt="Logo Komunitas" class="logo">
+    <div class="title">
+      <h1>Komunitas Shelter Warga Pa'baeng-baeng</h1>
+      <span>Kota Makassar</span>
+    </div>
+  </div>
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#berita">Berita</a>
+    <a href="#unit-anggota">Unit & Anggota</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="beranda" class="hero">
+  <div class="welcome-text">
+    <h1>Selamat Datang</h1>
+    <p>Di Komunitas Shelter Warga Pa'baeng-baeng</p>
+  </div>
+</section>
+
+
+<!-- SAMBUTAN KETUA -->
+<section id="profil">
+  <h1>Sambutan Ketua</h1>
+  <div class="profil-container">
+    <div class="profil-foto">
+      <img src="static/ketua.jpg" alt="Foto Ketua Komunitas">
+    </div>
+    <div class="profil-teks">
+      <h4>Nama Ketua: <span class="nama-ketua">Ahmad Zaky Guntur</span></h4>
+      <p>
+        Selamat datang di website <b>Komunitas Shelter Warga Pa'baeng-baeng</b>.
+        Kami berkomitmen membangun komunitas yang saling mendukung, menjaga lingkungan,
+        dan menciptakan suasana harmonis untuk semua warga.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- UNIT & ANGGOTA -->
+<section id="unit-anggota" class="container">
+  <h3>Unit & Anggota Shelter</h3>
+  
+  <div class="unit">
+    <h4>Divisi Keamanan</h4>
+    <ul>
+      <li>Andi Rahman</li>
+      <li>Budi Santoso</li>
+      <li>Cahyo Prasetyo</li>
+    </ul>
+  </div>
+
+  <div class="unit">
+    <h4>Divisi Kebersihan</h4>
+    <ul>
+      <li>Dewi Lestari</li>
+      <li>Eka Putri</li>
+      <li>Fajar Hidayat</li>
+    </ul>
+  </div>
+
+  <div class="unit">
+    <h4>Divisi Kesehatan</h4>
+    <ul>
+      <li>Gina Permata</li>
+      <li>Hendra Gunawan</li>
+      <li>Indah Safitri</li>
+    </ul>
+  </div>
+
+  <div class="unit">
+    <h4>Divisi Pendidikan & Sosialisasi</h4>
+    <ul>
+      <li>Joko Susanto</li>
+      <li>Kiki Amalia</li>
+      <li>Lukman Hakim</li>
+    </ul>
+  </div>
+
+  <div class="unit">
+    <h4>Divisi Logistik</h4>
+    <ul>
+      <li>Maya Fitriani</li>
+      <li>Naufal Rizki</li>
+      <li>Oka Pratama</li>
+    </ul>
+  </div>
+</section>
+
+<!-- BERITA -->
+<section id="berita">
+  <h2>Berita Terbaru</h2>
+
+  <div class="berita-container">
+
+
+    <div class="berita-scroll" id="beritaScroll">
+      <div class="berita-card">
+        <img src="static/berita1.jpg" alt="Berita 1">
+        <p class="caption">Gotong Royong Bersihkan Lingkungan</p>
+      </div>
+      <div class="berita-card">
+        <img src="static/berita2.jpg" alt="Berita 2">
+        <p class="caption">Pelatihan Daur Ulang Sampah</p>
+      </div>
+      <div class="berita-card">
+        <img src="static/berita3.jpg" alt="Berita 3">
+        <p class="caption">Acara Silaturahmi Warga</p>
+      </div>
+      <div class="berita-card">
+        <img src="static/berita4.jpg" alt="Berita 4">
+        <p class="caption">Penyuluhan Kesehatan Warga</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FORM PENGADUAN -->
+<section id="kontak" class="container">
+  <h3>Form Pengaduan Warga</h3>
+  <form action="https://formspree.io/f/mqaljprk" method="POST" class="form-pengaduan">
+    
+    <label for="nama">Nama:</label>
+    <input type="text" id="nama" name="nama" required>
+
+    <label for="email">Email (opsional):</label>
+    <input type="email" id="email" name="email">
+
+    <label for="pesan">Isi Pengaduan:</label>
+    <textarea id="pesan" name="pesan" rows="5" required></textarea>
+
+    <button type="submit">Kirim Pengaduan</button>
+  </form>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <p>Komunitas Shelter Warga Pa'baeng-baeng - Kota Makassar</p>
+  <p>Email: shelterpbb@gmail.com | Telp: 08124245938</p>
+  <p>© 2025 Komunitas Shelter Warga Pa’baeng-baeng</p>
+</footer>
+
+<!-- WA BUTTON -->
+<a href="https://wa.me/628124245938" target="_blank" class="wa-btn">💬 Hubungi via WhatsApp</a>
+
+<!-- JS -->
+<script src="js/hero-slider.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
